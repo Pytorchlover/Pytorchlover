@@ -1,0 +1,113 @@
+<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pytorchlover - Embodied Intelligence, Robot Manipulation, AI Agent Systems">
+  <title>Pytorchlover (JiKangyi)</title>
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+    <radialGradient id="accent-glow-l" cx="760" cy="110" r="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EE4C2C" stop-opacity="0.10"/>
+      <stop offset="60%" stop-color="#EE4C2C" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#EE4C2C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="traj-grad-l" x1="560" y1="175" x2="845" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#94A3B8" stop-opacity="0.5"/>
+      <stop offset="45%" stop-color="#D93F1E" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#EE4C2C"/>
+    </linearGradient>
+    <linearGradient id="grid-fade-l" x1="500" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#0F172A" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.08"/>
+    </linearGradient>
+    <clipPath id="card-clip-l">
+      <rect width="900" height="220" rx="14"/>
+    </clipPath>
+    <style>
+      .title {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "SF Pro Display", Helvetica, Arial, sans-serif;
+        font-size: 46px;
+        font-weight: 700;
+        letter-spacing: -0.03em;
+        fill: #0F172A;
+      }
+      .subtitle {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 16px;
+        font-weight: 400;
+        fill: #475569;
+      }
+      .meta {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 13.5px;
+        font-weight: 500;
+        fill: #64748B;
+      }
+      .axis-label {
+        font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+        font-size: 10.5px;
+        fill: #94A3B8;
+      }
+      .traj-pulse {
+        stroke-dasharray: 8 6;
+        animation: flow 18s linear infinite;
+      }
+      @keyframes flow {
+        from { stroke-dashoffset: 140; }
+        to { stroke-dashoffset: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .traj-pulse { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-clip-l)">
+    <rect width="900" height="220" fill="url(#bg-light)"/>
+    <rect width="900" height="220" fill="url(#accent-glow-l)"/>
+
+    <g stroke="url(#grid-fade-l)" stroke-width="1">
+      <line x1="560" y1="0" x2="560" y2="220"/>
+      <line x1="620" y1="0" x2="620" y2="220"/>
+      <line x1="680" y1="0" x2="680" y2="220"/>
+      <line x1="740" y1="0" x2="740" y2="220"/>
+      <line x1="800" y1="0" x2="800" y2="220"/>
+      <line x1="860" y1="0" x2="860" y2="220"/>
+      <line x1="500" y1="44" x2="900" y2="44"/>
+      <line x1="500" y1="88" x2="900" y2="88"/>
+      <line x1="500" y1="132" x2="900" y2="132"/>
+      <line x1="500" y1="176" x2="900" y2="176"/>
+    </g>
+
+    <g>
+      <path d="M 592 178 A 145 145 0 0 1 838 72" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="3 4" fill="none"/>
+      <path d="M 565 162 C 625 145, 650 75, 725 88 C 780 98, 805 64, 850 56" stroke="#CBD5E1" stroke-width="1.25" fill="none"/>
+      <path d="M 575 174 C 630 170, 655 112, 718 114 C 772 116, 792 66, 842 54" stroke="url(#traj-grad-l)" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+      <path class="traj-pulse" d="M 575 174 C 630 170, 655 112, 718 114 C 772 116, 792 66, 842 54" stroke="#FFFFFF" stroke-width="1.25" stroke-linecap="round" fill="none" opacity="0.7"/>
+
+      <line x1="652" y1="136" x2="718" y2="114" stroke="#94A3B8" stroke-width="1"/>
+      <line x1="718" y1="114" x2="788" y2="79" stroke="#94A3B8" stroke-width="1"/>
+
+      <circle cx="575" cy="174" r="4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.8"/>
+      <circle cx="652" cy="136" r="4.5" fill="#FFFFFF" stroke="#64748B" stroke-width="1.8"/>
+      <circle cx="718" cy="114" r="5" fill="#FFFFFF" stroke="#D93F1E" stroke-width="2"/>
+      <circle cx="788" cy="79" r="4.5" fill="#FFFFFF" stroke="#D93F1E" stroke-width="1.8"/>
+
+      <circle cx="842" cy="54" r="14" stroke="#D93F1E" stroke-width="1" opacity="0.22"/>
+      <circle cx="842" cy="54" r="7.5" stroke="#D93F1E" stroke-width="1.5" opacity="0.65"/>
+      <circle cx="842" cy="54" r="3" fill="#D93F1E"/>
+
+      <text x="585" y="191" class="axis-label">q0</text>
+      <text x="726" y="131" class="axis-label">τ(t)</text>
+      <text x="814" y="34" class="axis-label">SE(3)</text>
+    </g>
+
+    <rect x="44" y="54" width="3.5" height="112" rx="1.75" fill="#D93F1E"/>
+    <text x="66" y="98" class="title">Pytorchlover</text>
+    <text x="66" y="132" class="subtitle">Embodied Intelligence · Robot Manipulation · AI Agent Systems</text>
+    <text x="66" y="162" class="meta">JiKangyi · Shenzhen · PyTorch &amp; CUDA</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="219" rx="13.5" stroke="#E2E8F0"/>
+</svg>
